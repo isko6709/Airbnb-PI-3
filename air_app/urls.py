@@ -9,6 +9,7 @@ from .views import (
     ReviewViewSet,
     RulesViewSet,
     UserProfileViewSet,
+
     RegisterView, LoginView, LogoutView
 )
 
